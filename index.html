@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan Train Guide – Subways, Private Railways &amp; JR, Explained by a Tokyo Rail Fan</title>
+<meta name="description" content="How to ride Japan's subways, private railways, JR and local lines: train types, tickets, stations and the places each line takes you. Written by a Tokyo-based rail enthusiast.">
+<link rel="canonical" href="https://japan-train-guide.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Japan Train Guide">
+<meta property="og:description" content="Subways, private railways, JR and local lines, explained by a Tokyo rail fan.">
+<meta property="og:url" content="https://japan-train-guide.com/">
+<meta property="og:image" content="https://japan-train-guide.com/images/hero/slide-1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Japan Train Guide","url":"https://japan-train-guide.com/","inLanguage":"en"}
+</script>
+<style>
+:root{
+  --ink:#14202B; --body:#4B5763; --sub:#6B7681; --line:#E3E6EA; --soft:#F4F5F7; --paper:#FAFAF8;
+  --navy:#0F2D4A; --navy2:#173F66; --accent:#E2513B; --label:#0F2D4A;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--body);font-family:Inter,"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.7}
+a{color:var(--ink);text-underline-offset:3px}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+/* ===== ヘッダーとグローバルナビ ===== */
+.site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
+.brand .mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font:700 15px "Barlow Condensed",sans-serif}
+.brand .name{font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.lang{border:1px solid var(--line);border-radius:4px;padding:3px 10px;color:var(--sub);font-size:13px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.gnav{background:var(--navy)}
+.gnav ul{list-style:none;margin:0 auto;padding:0 24px;max-width:1140px;display:grid;grid-template-columns:repeat(8,1fr)}
+.gnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:58px;padding:6px 4px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent;text-align:center;line-height:1.25}
+.gnav a small{font:500 11px "Zen Kaku Gothic New",sans-serif;color:#9FB5CB}
+.gnav a:hover,.gnav a[aria-current="page"]{background:var(--navy2);border-bottom-color:var(--accent)}
+
+/* ===== スライドショー＋プロフィール ===== */
+.hero{padding:24px 0 8px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px}
+.slider{position:relative;border-radius:14px;overflow:hidden;background:#1B2A38;aspect-ratio:16/9}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;visibility:hidden}
+.slide.is-active{opacity:1;visibility:visible}
+.slide img{width:100%;height:100%;object-fit:cover}
+/* 写真がまだ無いときの仮表示 */
+.ph{position:absolute;inset:0;display:none;place-items:center;text-align:center;color:#C9D6E2;font:600 15px Inter,sans-serif;
+  background:repeating-linear-gradient(135deg,#1E3247 0 22px,#223A52 22px 44px)}
+.ph span{background:rgba(0,0,0,.35);padding:8px 14px;border-radius:6px}
+img.missing{display:none}
+img.missing+.ph{display:grid}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:60px 26px 22px;background:linear-gradient(transparent,rgba(5,15,25,.78));color:#fff}
+.cap .tag{display:inline-block;background:var(--accent);font:700 11.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:3px}
+.cap h2{margin:8px 0 2px;font-size:26px;line-height:1.3}
+.cap p{margin:0;color:#D5E0EA;font-size:14.5px}
+.cap a{color:#fff}
+.s-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.s-prev{left:14px}.s-next{right:14px}
+.dots{position:absolute;right:20px;top:18px;display:flex;gap:8px}
+.dots button{width:10px;height:10px;border-radius:5px;border:0;padding:0;background:rgba(255,255,255,.5);cursor:pointer;transition:width .3s}
+.dots button[aria-current="true"]{background:#fff;width:26px}
+
+.profile{display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 22px}
+.profile .icon{width:112px;height:112px;border-radius:50%;overflow:hidden;border:4px solid #fff;box-shadow:0 0 0 3px var(--accent);background:#DCE4EC;position:relative;flex:none}
+.profile .icon img{width:100%;height:100%;object-fit:cover}
+.profile .icon .ph{font-size:12px;background:#DCE4EC;color:var(--sub)}
+.profile .icon .ph span{background:none;padding:0}
+.profile .role{margin:14px 0 0;font:600 12.5px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.profile h2{margin:2px 0 8px;font-size:21px;color:var(--ink)}
+.profile p{margin:0 0 16px;font-size:14.5px;line-height:1.65}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 18px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--navy);color:var(--navy);background:#fff}
+.btn-primary{background:var(--navy);color:#fff}
+.profile .btn{width:100%}
+.profile .sns{margin-top:12px;font-size:13.5px;color:var(--sub)}
+
+/* ===== カテゴリーの写真タイル ===== */
+section{padding:40px 0}
+.sec-title{display:flex;align-items:baseline;gap:12px;margin:0 0 18px}
+.sec-title h2{margin:0;font-size:26px;color:var(--ink)}
+.sec-title span{font:500 14px "Zen Kaku Gothic New",sans-serif;color:var(--sub)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;background:#F1F3F7;padding:22px;border-radius:14px}
+.tile{display:block;text-decoration:none;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 4px 14px -8px rgba(15,45,74,.35);transition:transform .2s}
+.tile:hover{transform:translateY(-3px)}
+.tile .img{position:relative;aspect-ratio:1/1;background:#203447}
+.tile .img img{width:100%;height:100%;object-fit:cover}
+.tile .label{margin-top:10px;background:var(--label);color:#fff;text-align:center;padding:13px 8px;font-weight:700;font-size:17px;line-height:1.3}
+.tile .label small{display:block;font:500 12px "Zen Kaku Gothic New",sans-serif;color:#A9BDD1}
+
+/* ===== おすすめ記事 ===== */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--body)}
+.feature .img{position:relative;aspect-ratio:16/10;background:#203447}
+.feature .img img{width:100%;height:100%;object-fit:cover}
+.feature .body{padding:16px 18px 18px}
+.feature .cat{font:600 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.feature h3{margin:4px 0 6px;font-size:18px;line-height:1.4;color:var(--ink)}
+.feature p{margin:0;font-size:14.5px}
+
+/* ===== News ===== */
+.news-head{background:var(--accent);color:#fff;padding:14px 28px;margin:0 0 22px;font:700 26px "Barlow Condensed",sans-serif;letter-spacing:.08em;border-radius:6px}
+.news{list-style:none;margin:0;padding:10px 30px;background:#FDEBE6;border-radius:14px}
+.news li{display:flex;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid #F3CFC5}
+.news li:last-child{border-bottom:0}
+.news time{flex:none;background:#fff;color:var(--accent);border-radius:5px;padding:4px 10px;font-size:14px}
+.news a{text-decoration:none}.news a:hover{text-decoration:underline}
+
+.sister{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:var(--navy);color:#DCE6EF;border-radius:12px;padding:22px 26px}
+.sister strong{color:#fff;font-size:18px;display:block}
+.sister .btn{border-color:#fff}
+
+footer{background:var(--navy);color:#B8C7D6;margin-top:40px;padding:34px 0;font-size:14px}
+footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer a{color:#DCE6EF;text-decoration:none;margin-right:16px}
+footer a:hover{text-decoration:underline}
+
+/* ===== スマホ・タブレット ===== */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .profile{flex-direction:row;text-align:left;gap:20px}
+  .profile .icon{width:88px;height:88px}
+  .profile .role{margin-top:0}
+  .profile .btn{width:auto}
+  .tiles{gap:12px;padding:14px}
+  .tile .label{font-size:15px;padding:10px 6px}
+  .features{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .menu-btn{display:grid;place-items:center}
+  .gnav{display:none}
+  .gnav.open{display:block}
+  .gnav ul{grid-template-columns:1fr 1fr;padding:0}
+  .gnav a{flex-direction:row;justify-content:flex-start;gap:8px;padding:12px 20px;min-height:50px;border-bottom:1px solid #1E4266}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .cap h2{font-size:20px}.cap{padding:40px 18px 16px}
+  .s-btn{width:36px;height:36px}
+  .features{grid-template-columns:1fr}
+  .news{padding:6px 18px}.news li{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@media (max-width:520px){
+  .s-btn{display:none}
+  .brand .name{font-size:18px}
+  .profile{flex-direction:column;text-align:center}
+  .profile .btn{width:100%}
+  .slider{aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:reduce){.slide,.tile,.dots button{transition:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/"><span class="mark">JT</span><span class="name">Japan Train Guide</span></a>
+    <div style="display:flex;gap:10px;align-items:center">
+      <span class="lang" title="More languages coming soon">EN</span>
+      <button class="menu-btn" type="button" aria-controls="gnav" aria-expanded="false" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <!-- グローバルナビゲーション -->
+  <nav class="gnav" id="gnav" aria-label="Main">
+    <ul>
+      <li><a href="/subway/">Subways<small>地下鉄</small></a></li>
+      <li><a href="/private-railways/">Private Railways<small>大手私鉄</small></a></li>
+      <li><a href="/jr/">JR<small>JR線</small></a></li>
+      <li><a href="/local-lines/">Local Lines<small>ローカル線</small></a></li>
+      <li><a href="/stations/">Stations<small>駅紹介</small></a></li>
+      <li><a href="/tips/">Tips<small>旅のコツ</small></a></li>
+      <li><a href="/news/">News<small>お知らせ</small></a></li>
+      <li><a href="/sightseeing/">Sightseeing<small>観光</small></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ===== スライドショー＋プロフィール ===== -->
+<section class="hero" aria-label="Featured">
+  <div class="wrap hero-grid">
+    <!-- 写真は images/hero/ に slide-1.jpg, slide-2.jpg … で入れる（横長 1600×900 程度）。枚数を増やすときは .slide を1つコピーする -->
+    <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Railway photos">
+      <div class="slide is-active" aria-roledescription="slide" aria-label="1 of 3">
+        <img src="/images/hero/slide-1.jpg" alt="An N700 series Shinkansen speeding through a station" onerror="this.classList.add('missing')">
+        <div class="ph"><span>Photo: images/hero/slide-1.jpg</span></div>
+        <div class="cap"><span class="tag">JR</span><h2><a href="/jr/">How to ride the Shinkansen</a></h2><p>Tickets, seats and luggage on Japan's bullet trains.</p></div>
+      </div>
+      <div class="slide" aria-roledescription="slide" aria-label="2 of 3">
+        <img src="/images/hero/slide-2.jpg" alt="A yellow Kotoden train passing a turret of Takamatsu Castle" onerror="this.classList.add('missing')">
+        <div class="ph"><span>Photo: images/hero/slide-2.jpg</span></div>
+        <div class="cap"><span class="tag">Local Lines</span><h2><a href="/local-lines/">Kotoden: past the castle moat in Takamatsu</a></h2><p>Japan's best local lines and scenic railways.</p></div>
+      </div>
+      <div class="slide" aria-roledescription="slide" aria-label="3 of 3">
+        <img src="/images/hero/slide-3.jpg" alt="A red Keikyu train bound for Narita Airport arriving at a platform" onerror="this.classList.add('missing')">
+        <div class="ph"><span>Photo: images/hero/slide-3.jpg</span></div>
+        <div class="cap"><span class="tag">Private Railways</span><h2><a href="/private-railways/">Private railways: from the city to the airport</a></h2><p>Keikyu, Keisei, Keio and more, line by line.</p></div>
+      </div>
+      <button class="s-btn s-prev" type="button" aria-label="Previous photo">‹</button>
+      <button class="s-btn s-next" type="button" aria-label="Next photo">›</button>
+      <div class="dots" role="group" aria-label="Choose photo"></div>
+    </div>
+
+    <!-- 管理人プロフィールへの誘導。アイコンは images/profile/icon.jpg（正方形 400×400 程度） -->
+    <aside class="profile" aria-label="About the author">
+      <div class="icon">
+        <img src="/images/profile/icon.jpg" alt="The site author, in silhouette, looking at Taipei 101 at dusk" onerror="this.classList.add('missing')">
+        <div class="ph"><span>icon.jpg</span></div>
+      </div>
+      <div>
+        <p class="role">Site author</p>
+        <h2>Hi, I'm a Tokyo rail fan</h2>
+        <p>I ride these lines every day and write every guide from my own trips. The photos are mine, too.</p>
+        <a class="btn btn-primary" href="/about/">Read my profile →</a>
+        <div class="sns">Instagram: <a href="https://www.instagram.com/travel_express_tokyo/">@travel_express_tokyo</a></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ===== カテゴリー（写真タイル）。写真は images/categories/ に（正方形 800×800 程度） ===== -->
+<section aria-labelledby="cat-title">
+  <div class="wrap">
+    <div class="sec-title"><h2 id="cat-title">Explore by category</h2><span>カテゴリー</span></div>
+    <div class="tiles">
+      <a class="tile" href="/subway/"><div class="img"><img src="/images/categories/subway.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>subway.jpg</span></div></div><div class="label">Subways<small>地下鉄</small></div></a>
+      <a class="tile" href="/private-railways/"><div class="img"><img src="/images/categories/private-railways.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>private-railways.jpg</span></div></div><div class="label">Private Railways<small>大手私鉄</small></div></a>
+      <a class="tile" href="/jr/"><div class="img"><img src="/images/categories/jr.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>jr.jpg</span></div></div><div class="label">JR<small>JR線</small></div></a>
+      <a class="tile" href="/local-lines/"><div class="img"><img src="/images/categories/local-lines.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>local-lines.jpg</span></div></div><div class="label">Local Lines<small>ローカル線</small></div></a>
+      <a class="tile" href="/stations/"><div class="img"><img src="/images/categories/stations.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>stations.jpg</span></div></div><div class="label">Stations<small>駅紹介</small></div></a>
+      <a class="tile" href="/tips/"><div class="img"><img src="/images/categories/tips.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>tips.jpg</span></div></div><div class="label">Tips<small>旅のコツ</small></div></a>
+      <a class="tile" href="/news/"><div class="img"><img src="/images/categories/news.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>news.jpg</span></div></div><div class="label">News<small>お知らせ</small></div></a>
+      <a class="tile" href="/sightseeing/"><div class="img"><img src="/images/categories/sightseeing.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>sightseeing.jpg</span></div></div><div class="label">Sightseeing<small>観光</small></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== おすすめ記事。写真は images/articles/ に（横長 1200×750 程度） ===== -->
+<section aria-labelledby="pick-title" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-title"><h2 id="pick-title">Start here</h2><span>おすすめ記事</span></div>
+    <div class="features">
+      <a class="feature" href="/private-railways/keio/"><div class="img"><img src="/images/articles/keio.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>articles/keio.jpg</span></div></div><div class="body"><div class="cat">Private Railways</div><h3>Keio Line from Shinjuku: train types, tickets and Mt. Takao</h3><p>The easiest day trip from central Tokyo, and a great first private railway to learn.</p></div></a>
+      <a class="feature" href="/tips/train-types/"><div class="img"><img src="/images/articles/train-types.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>articles/train-types.jpg</span></div></div><div class="body"><div class="cat">Tips</div><h3>Local, Rapid, Express: what the train types mean</h3><p>Faster trains skip stations. Here's how to pick the right one.</p></div></a>
+      <a class="feature" href="/stations/shinjuku/"><div class="img"><img src="/images/articles/shinjuku.jpg" alt="" onerror="this.classList.add('missing')"><div class="ph"><span>articles/shinjuku.jpg</span></div></div><div class="body"><div class="cat">Stations</div><h3>Shinjuku Station: finding the Keio, Odakyu and subway platforms</h3><p>One of the world's busiest stations, made manageable.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== News（新しいお知らせを一番上に追加する） ===== -->
+<section aria-labelledby="news-title" style="padding-top:8px">
+  <div class="wrap">
+    <h2 class="news-head" id="news-title">NEWS</h2>
+    <ul class="news">
+      <li><time datetime="2026-12-16">2026.12.16</time><a href="/private-railways/keio/">Our first line guide is out: the Keio Line.</a></li>
+      <li><time datetime="2026-12-16">2026.12.16</time><span>Japan Train Guide has launched.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="sister">
+      <div><strong>Need yen before you ride?</strong>Compare exchange shops near Tokyo's major stations by real rates.</div>
+      <a class="btn" href="https://exchange-map.tokyotech-express.com/en/">Tokyo Exchange Map →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div><a href="/about/">About</a><a href="/privacy/">Privacy policy</a><a href="/contact/">Contact</a></div>
+    <div>© 2026 Japan Train Guide. Timetables and fares change – always check with the railway before you travel.</div>
+  </div>
+</footer>
+
+<script>
+// ===== スライドショー（6秒ごとに切り替え。マウスを乗せている間と、「動きを減らす」設定のときは止まる） =====
+(function () {
+  const root = document.getElementById("slider");
+  const slides = [...root.querySelectorAll(".slide")];
+  const dots = root.querySelector(".dots");
+  let i = 0, timer = null;
+  slides.forEach((_, n) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.setAttribute("aria-label", "Photo " + (n + 1));
+    b.addEventListener("click", () => { go(n); restart(); });
+    dots.appendChild(b);
+  });
+  function go(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle("is-active", k === i));
+    [...dots.children].forEach((d, k) => d.setAttribute("aria-current", k === i));
+  }
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function start() { if (!still && !timer) timer = setInterval(() => go(i + 1), 6000); }
+  function stop() { clearInterval(timer); timer = null; }
+  function restart() { stop(); start(); }
+  root.querySelector(".s-prev").addEventListener("click", () => { go(i - 1); restart(); });
+  root.querySelector(".s-next").addEventListener("click", () => { go(i + 1); restart(); });
+  root.addEventListener("mouseenter", stop); root.addEventListener("mouseleave", start);
+  root.addEventListener("focusin", stop); root.addEventListener("focusout", start);
+  // スマホ：左右にスワイプで切り替え
+  let x0 = null;
+  root.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); restart(); }
+  });
+  go(0); start();
+})();
+
+// ===== スマホのメニュー開閉 =====
+(function () {
+  const btn = document.querySelector(".menu-btn"), nav = document.getElementById("gnav");
+  btn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+    btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+})();
+</script>
+</body>
+</html>
